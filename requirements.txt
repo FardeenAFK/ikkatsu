@@ -1,0 +1,7 @@
+customtkinter>=5.2
+tkinterdnd2>=0.4
+pystray>=0.19
+Pillow>=10.0
+plyer>=2.1
+yt-dlp>=2026.8.19
+gallery-dl>=1.32
